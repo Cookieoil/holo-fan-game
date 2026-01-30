@@ -1,0 +1,433 @@
+[background arg="res://hololiveBackground/background_2.png" fade="0.0"]
+audio music1 "res://sounds/Loop/BigFire.wav" [fade="2.0" volume="0.0"]
+audio music2 "res://sounds/Loop/crowdpanic-6442.wav" [fade="2.0" volume="0.0"]
+The kid tries to open his eyes, but there's only darkness.
+He hears nothing but the anguished screams of people.
+Amid the chaos, he picks up a voice—one that's familiar.
+ManVoice: Hey! What do you think you're doing!?
+audio "res://sounds/glass-bottle-smash-277554.mp3"
+There’s a noise of something breaking by a loud smash.
+ManVoice: Aren't you also a beast man? Don't you have any respect for us gremlin?
+WomanVoice: Silent! You're in the way of progress.
+WomanVoice: This land is decided for the new construction works.
+WomanVoice: I order you all to leave immediately, or we will set more houses of fire.
+ManVoice: How dare you!? This is Freesia!
+ManVoice: We have been protecting this village before Advent. We aren't gonna back down!
+ManVoice: That's right! Let all take them down together!
+ManVoice: She's a lion with no fangs. We're out number her.
+audio "res://sounds/gun-shot-359196.mp3"
+audio music2 -
+A loud gunshot immediately silenced all noises.
+WomanVoice: See, this is the power of progress.
+WomanVoice: I could take you all down at once with this weapon.
+WomanVoice: Now know your place and start moving, gremlins.
+WomanVoice: You better feel honor. I will let you witness the rise of a new era.
+ManVoice: You can't... leave the kid alone!
+There are sounds of crying children.
+ManVoice: Casper! Casper!
+Casper: zzz....
+audio music3 "res://sounds/Loop/human_snorning_child_10_years_old_sleeping_81576.mp3" [volume="-6.0"]
+[background arg="res://hololiveBackground/background_3.png" fade="3.0"]
+audio music1 -
+ 
+There lies Casper, sleeping peacefully beside the other gremlin children.
+audio "res://sounds/Loop/anime-cicadas-chirping-satisfying-261810.wav" [volume="0.0"]
+audio music2 "res://sounds/Loop/fan_with_mosquito.wav" [volume="0.0"]
+
+The afternoon heat doesn't bother him at all—
+not even the smell of sweat and stinky feet.
+Casper: zzz....
+Arthur: Casper... You're too loud.
+Says the kid with the square face.
+Casper: zzz...
+Arthur: Hey Casper?
+Casper: zzz...
+[background arg="res://hololiveBackground/background_4.png" fade="0.0"]
+Arthur: Ahhhhh!
+audio music3 -
+Arthur: I can't take this anymore.
+[background arg="res://hololiveBackground/background_5.png" fade="0.0"]
+Casper: What's the matter?
+Casper mumbles while rubbing his eyes.
+[background arg="res://hololiveBackground/background_6.png" fade="0.0"]
+Casper: Ghhh!
+[background arg="res://hololiveBackground/background_7.png" fade="0.0"]
+YoungMan: Hey, first years. Don't you see your senpai trying to sleep here?
+YoungMan: Shut the hell up, will you?
+Arthur: I can't stand it!
+Arthur: How am I supposed to sleep in this condition?
+Casper: mmmm....
+Emma: I agree.
+Says the skinny girl with shoulder-length hair.
+Emma: This is absolutely torture. We can't sleep like this at all.
+YoungMan: I don't care what you're whining about.
+YoungMan: Just shut up and sleep. That boy seems to be sleeping just fine.
+Arthur: Casper is the only one who can!
+Arthur: This place is hot and tiny! We're sweating to death here!
+[background arg="res://hololiveBackground/background_8.png" fade="0.0"]
+YoungMan: You noisy brats!
+audio music2 -
+The man kicks out Arthur and his friends. They are flying out screaming.
+YoungMan: Go out and complain to the sun!
+The other kids laugh as they watch.
+[background arg="res://hololiveBackground/background_9.png" fade="0.0"]
+Emma: Ahh... dammit.
+Emma: We were trying hard to find a sleeping spot. Now there's no room to rest.
+Arthur: Screw them!
+Arthur: I would rather sleep outdoors. Much better than being curled into a pack.
+Emma: You're talking bold... but how are we gonna survive in this heat.
+Arthur: Ah... I have no idea.
+[background arg="res://hololiveBackground/background_10.png" fade="0.0"]
+Casper: You're right, Arthur. The air outside feels much nicer.
+Casper: And these boxes are so comfy. I could actually sleep like this.
+[background arg="res://hololiveBackground/background_11.png" fade="0.0"]
+Arthur: Oi! How could you fall asleep so easily?
+Arthur: Did the heat fried up your brain too? Wake the hell up!
+Emma: You know. If he's doing fine, then we should just leave him.
+Emma: Also, these boxes give good shades. There are so many of them.
+Arthur: I won't allow it!
+[background arg="res://hololiveBackground/background_12.png" fade="0.0"]
+Arthur: I'm not letting any of you sleep in the trash dump.
+Arthur: We're going to find some nice shady spots under the trees or roofs.
+Emma: Stubborn, aren't we?
+Emma: Or we can beg them to let us back in.
+[background arg="res://hololiveBackground/background_13.png" fade="0.0"]
+Arthur: No way! Where's your pride as a gremlin?
+Arthur: We would rather die with honor than dropping to our knees.
+Emma: Wait... Why do you include me as well?
+[background arg="res://hololiveBackground/background_14.png" fade="0.0"]
+Casper: Guys....
+Casper: Do you think we can return to our homes?
+[background arg="res://hololiveBackground/background_15.png" fade="0.0"]
+...
+[background arg="res://hololiveBackground/background_16.png" fade="0.0"]
+Arthur: Casper...
+[background arg="res://hololiveBackground/background_17.png" fade="0.0"]
+Emma: I don't think so.
+Arthur: Emma, what are you saying?
+Emma: I don't want false hope. We've been in this camp for six months since then.
+Emma: Not even a letter. And the guards say they haven't heard anything about them.
+[background arg="res://hololiveBackground/background_18.png" fade="0.0"]
+Emma: Seriously, don't you guys feel weird?
+Emma: It's like we're being separated from the outside world.
+Emma: We spent all day in the mines. Morning till night, until our hands bleed.
+Emma: And yet one gram of gold can't even buy us a full bowl of rice.
+Emma: And when one of us is injured, they don't even bat an eye.
+Emma: It's like... They don't seem to care if we survive, let alone let us free.
+[background arg="res://hololiveBackground/background_19.png" fade="0.0"]
+Emma quickly leans forward
+[background arg="res://hololiveBackground/background_20.png" fade="0.0"]
+Arthur: Ahhhh!
+Arthur: Emma, Not you too!?
+[background arg="res://hololiveBackground/background_21.png" fade="0.0"]
+Emma: It's so scary talking about the future.
+Emma: But I feel at peace with you guys. I'm sure there's a way.
+Emma: So Casper, you just have to believe.
+Emma: I'm sure Elizabeth won't abandon her children.
+[background arg="res://hololiveBackground/background_22.png" fade="0.0"]
+Casper: You're right, there surely is a future for us.
+Casper: As long as us three are together. We sure will overcome these trials.
+[background arg="res://hololiveBackground/background_23.png" fade="0.0"]
+Arthur: ghhhh!
+Emma: You fool! What the hell are you doing?
+Emma: You weak! You dumbass! Horse face!
+
+[background arg="res://hololiveBackground/background_24.png" fade="0.0"]
+Crying sounds.
+Emma: Oh, don't act soft all of sudden.
+Emma: Where's the gremlin pride you were talking about!?
+Crying sounds.
+Emma: ...
+Emma: Fine, I'm sorry. Okay.
+Emma: Just... stop crying...
+Casper: That sounds like a girl.
+Emma: What do you mean, it's not me.
+Emma: I'm skinny but not a baby. This fall doesn't hurt at all.
+Casper: No, I mean from someone else...
+Emma: What?
+
+[background arg="res://hololiveBackground/background_25.png" fade="0.0"]
+Emma: ...
+Emma: Oh, I see.
+
+[background arg="res://hololiveBackground/background_26.png" fade="0.0"]
+A-chan: I'm sorry, I was just walking by and overheard your speech.
+A-chan: I couldn't help but tear up. You've all suffered so much.
+A-chan: I wish I could do anything to help.
+[background arg="res://hololiveBackground/background_27.png" fade="0.0"]
+Arthur: Oh Elizabeth, who's this lovely girl?
+Arthur: Have you sent me an angel from heaven?
+A-chan: I'm... I'm not an angel!
+A-chan: I'm just A-chan...
+Emma: Arthur, you idiot. She's surely one of them.
+Emma: She's using that cute face to make us forget about our goal.
+Emma: Put your guard up, dammit!
+
+[background arg="res://hololiveBackground/background_28.png" fade="0.0"]
+Casper: That outfit... are you a student?
+A-chan: Ah... yes. I, um, I am from a school nearby.
+
+[background arg="res://hololiveBackground/background_29.png" fade="0.0"]
+Casper: School? I think I know what it is.
+Casper: They said it's your second home... That means it's a good place for a nap.
+Arthur: You fool, it's much better than that!
+Arthur: In school you could get surrounded by girls, and they would even share their bentos!
+Emma: But... I heard you would get punished if you don't study in school.
+Emma: They must have struck the students real bad if they didn't listen.
+
+[background arg="res://hololiveBackground/background_30.png" fade="0.0"]
+A-chan: No! School is the institution of education!
+A-chan: In school, you could learn so many different things.
+A-chan: And they have all kinds of books. You could never get bored!
+Emma: See, I was right. That sounds absolutely terrible.
+A-chan: It's not!
+[background arg="res://hololiveBackground/background_31.png" fade="0.0"]
+A-chan: Wait there! I know some interesting books from the library.
+A-chan: I'm sure you would fall in love with each page.
+Arthur: Guys, did you hear that? I think A-chan fell for me.
+Emma: No, you dimwit. She's going to brainwash us with knowledge.
+Casper: But we can't read though.
+Emma: Oh yes... Then that means we're safe.
+A-chan: Ah, you're right! I should show you guys a picture book instead.
+Emma: NOOO!!
+[background arg="res://hololiveBackground/background_32.png" fade="0.0"]
+The four of them meet at the same spot everyday.
+After school, A-chan would read them the picture book.
+A-chan: It's a very intriguing book, I promise.
+A-chan: This is about the history of the Bloodflame kingdom.
+Arthur: No way, isn't that Elizabeth picture with her sword?
+Arthur: She looks so damn cool!
+Emma: Who's that dumb face pressed against the camera?
+A-chan: That's Gigi Murin on the right side! She's also a gremlin like you all.
+A-chan: She's the legendary guardian of Justice.
+A-chan: They said when Elizabeth needs her the most, she always comes by her side.
+Emma: Why does it look like Liz has enough of her shit?
+A-chan: No, no. They have very cool stories. Let me show you.
+[background arg="res://hololiveBackground/background_33.png" fade="0.0"]
+A-chan: Let's start at the beginning, okay? When we're still in the stone age.
+A-chan: Back then, our civilization included only one man and one woman.
+A-chan: In that freezing cave. The couples gave birth to a young, healthy boy.
+[background arg="res://hololiveBackground/background_34.png" fade="0.0"]
+A-chan: His parents love him so much that they don't want to see him hurt.
+A-chan: So they teach him about the dangers outside the cave.
+A-chan: To remind him, his dad draws on the wall all sorts of monsters.
+[background arg="res://hololiveBackground/background_35.png" fade="0.0"]
+A-chan: But the young boy is a brave and curious one.
+A-chan: He could no longer contain his excitement for the outside world.
+A-chan: So one day, he came up to them and expressed his desires in words.
+Emma: Wait... aren't that young boy a bit too old?
+Arthur: Shut up, Emma! You aren't supposed to question A-chan words!
+Emma: Fine... Please go on.
+[background arg="res://hololiveBackground/background_36.png" fade="0.0"]
+A-chan: His parents know they could no longer hold him back.
+A-chan: So they finally agree to let go of their only child.
+A-chan: The young boy grabs his bag and steps into the wild.
+A-chan: Even on their departure, his heart knows no fear but joy.
+A-chan: His parents keep waving hands until his presence disappears in the sun.
+A-chan: Only then do they go back to their cave and make another child.
+[background arg="res://hololiveBackground/background_37.png" fade="0.0"]
+A-chan: The boy, however, doesn't have his journey easy.
+A-chan: Wandering on the sea, he could only see an endless horizon.
+[background arg="res://hololiveBackground/background_38.png" fade="0.0"]
+A-chan: He made friends with seagulls and food, but not quick enough to make them into food.
+A-chan: His body soon exhausted from the long journey.
+A-chan: The boy sat down and started to accept his fate. His face filled with sadness.
+[background arg="res://hololiveBackground/background_39.png" fade="0.0"]
+A-chan: But then, from under the water something came up.
+A-chan: It's bigger than any fish he saw. Its size is enough to sway his boat.
+[background arg="res://hololiveBackground/background_40.png" fade="0.0"]
+A-chan: Rises up from the surface is a Takodachi. Most dangerous predator of the sea.
+A-chan: Yet it appears to be friendly and chill.
+A-chan: Sitting on its head is the first person he saw outside the cave.
+A-chan: But she's not like him. She had tamed the sea beast.
+A-chan: Such skill has never been seen before. It's something only she can do.
+A-chan: That's when he knows he has found a talent.
+[background arg="res://hololiveBackground/background_41.png" fade="0.0"]
+Casper: Wait, A-chan... I have a question.
+A-chan: Yes. What's concerning you, my precious student?
+Casper: What do you mean by 'talent'?
+A-chan: It's such a weird word, right? Nowadays we rarely call someone talented.
+A-chan: A talent is simply a person with incredible ability.
+A-chan: For example, the first talents we found could do many inhuman things.
+A-chan: Like flying, super huge, controlling nature elements, and many more.
+A-chan: There's even one that oversees the order of planets!
+Casper: People said I sleep more than normal. Does that make me a talent?
+Emma: No, Casper.
+Emma: You're just simply a lazy head.
+Casper: Oh...
+[background arg="res://hololiveBackground/background_42.png" fade="0.0"]
+A-chan: Now, let's get back to the story.
+A-chan: During that time, normal folks and talents live in harmony with each other.
+A-chan: The talents use their gifted ability to give them a helping hand.
+[background arg="res://hololiveBackground/background_43.png" fade="0.0"]
+A-chan: Soon, human civilization rapidly changed.
+A-chan: With the help of talents, we start building houses instead of living in caves.
+A-chan: Till this day, people still agree that it's the brightest era of mankind.
+[background arg="res://hololiveBackground/background_44.png" fade="0.0"]
+A-chan: But people started to grow jealous of those supernatural abilities.
+A-chan: They don't just want to live wealthy. They want to be the talents themselves.
+A-chan: That greed also grew into the Dezking. And he refuses to accept this.
+A-chan: He tasked his most talented alchemist to turn him into a talented man, too.
+[background arg="res://hololiveBackground/background_45.png" fade="0.0"]
+A-chan: To achieve that impossible dream, they used all sorts of experiments.
+A-chan: Even the most wicked and forbidden method.
+A-chan: They started worshipping the devils of the abyss.
+A-chan: Fulfilling all of its requests. Believing it would grant them the blessing of talent.
+[background arg="res://hololiveBackground/background_46.png" fade="0.0"]
+A-chan: The devil, however, could not satisfy its hungry belly.
+A-chan: So one day, it ordered them to sacrifice a human girl.
+A-chan: One of them willingly steps in front of the ritual pool.
+[background arg="res://hololiveBackground/background_47.png" fade="0.0"]
+A-chan: She makes herself fall into the bucket of blood.
+A-chan: Shiori, the poor girl... If only she didn't have her eyes blinded.
+A-chan: She would see the skulls of those before her at the bottom.
+A-chan: But she couldn't see the devils' lies, so she lets herself fall deeper and deeper.
+[background arg="res://hololiveBackground/background_48.png" fade="0.0"]
+A-chan: The blood starts to enter her veins through her hollow eyes.
+A-chan: For a quick moment, she sees things that no mortal eyes could see.
+A-chan: No one knows what shiori witnessed.
+A-chan: The only thing we know for sure, is that what she learned had changed her forever.
+A-chan: Making her kind heart turned ugly and evil.
+[background arg="res://hololiveBackground/background_49.png" fade="0.0"]
+A-chan: The ritual was beyond success.
+A-chan: With the newfound power from the abyss, Shiori becomes the most talented alive.
+A-chan: But instead of using it for mankind, she started her own revenge.
+[background arg="res://hololiveBackground/background_50.png" fade="0.0"]
+A-chan: Shiori, along with four other betrayed dezciples, had carried out the king's execution.
+A-chan: They're called the Advent, the most fearsome criminals.
+A-chan: Facing them is Justice. The kingdom's most talented warriors.
+A-chan: Yet they're no match against Advent.
+A-chan: Each took their last breath protecting the king's corpse.
+
+[background arg="res://hololiveBackground/background_51.png" fade="0.0"]
+A-chan: The news soon spread across the kingdom, erupting chaos in all corners.
+A-chan: The ravens filled the sky, turning day into night.
+A-chan: Some look up, terrified, wondering what's going to happen to them.
+[background arg="res://hololiveBackground/background_52.png" fade="0.0"]
+A-chan: Everyone was in a hurry away from the castle, except for a red-haired woman.
+A-chan: She's one of the bravest men, but she's no talent.
+A-chan: Yet, her spirit burned bright.
+
+[background arg="res://hololiveBackground/background_53.png" fade="0.0"]
+A-chan: Standing atop the crowd, she doesn't hesitate to take off her cloak.
+A-chan: Terrified folk witnessed her long, flowing red hair like a symbol of hope.
+A-chan: "I fear not if Shiori sees me through the raven eyes.."
+A-chan: "I will be your sword, won't you be my shield?!"
+A-chan: She's actually rambling a lot, but that's the only thing they remember.
+A-chan: Still, they throw up their fists, nonetheless. They aren't gifted but eager to fight.
+
+[background arg="res://hololiveBackground/background_54.png" fade="0.0"]
+A-chan: Her rebellion, however, doesn't go unpunished.
+A-chan: But no matter what Shiori did, her spirit goes unbroken.
+A-chan: Then came the day that Elizabeth grew mature from all the fights and bloodshed.
+A-chan: The Justice started the ceremony. The first time ever they accept a normal human.
+A-chan: Hundreds of people come into the church to see the moment. Not one seat left.
+A-chan: Placed on her head are the hands of each remaining member of Justice.
+A-chan: Each says their loyal vows, promising to fight along her side.
+A-chan: Then, forming atop her chest is a blue fire.
+A-chan: Witnessed folks can't help but hold their hands in prayer
+A-chan: Their chanting voices title her "Elizabeth Rose Bloodflame".
+
+[background arg="res://hololiveBackground/background_55.png" fade="0.0"]
+A-chan: And then comes the cool part, Justice matches war against Advent.
+A-chan: With the support of fearless citizens, they managed to break into Advent’s hideout.
+A-chan: But standing before her is Biboo, one of the Advent members.
+[background arg="res://hololiveBackground/background_56.png" fade="0.0"]
+A-chan: Biboo kneels and chains her wicked spell, making the ground beneath shaking.
+[background arg="res://hololiveBackground/background_57.png" fade="0.0"]
+A-chan: ‘ดิ ษณัฐ’ she says, raising up from the ground sharp earth pillars.
+A-chan: The people saw matrix of pillars and smoke coming from afar.
+A-chan: Their hope suddenly dropped.
+
+[background arg="res://hololiveBackground/background_58.png" fade="0.0"]
+A-chan: But Elizabeth comes out completely fine.
+A-chan: I told you, she’s the baddest.
+A-chan: Not even care to batting an eye.
+A-chan: Her gremlin comrade turned the stone pillars into rubbish with her steel hands.
+[background arg="res://hololiveBackground/background_59.png" fade="0.0"]
+A-chan: The Advent, however, is relentless.
+A-chan: Before anyone could react, coming down from the sky is a demonic raven.
+A-chan: Its feet quickly snap at Elizabeth, ready to tear her apart.
+[background arg="res://hololiveBackground/background_60.png" fade="0.0"]
+A-chan: Or so it thought…
+[background arg="res://hololiveBackground/background_61.png" fade="0.0"]
+A-chan: BOOM!!
+[background arg="res://hololiveBackground/background_62.png" fade="0.0"]
+A-chan: Elizabeth charges through the explosion.
+A-chan: But standing before her are the most fearsome beast men.
+
+[background arg="res://hololiveBackground/background_63.png" fade="0.0"]
+A-chan: FuwaMoco! The duo sisters that spread chaos across the kingdom.
+A-chan: Their sharp claws are known to cut through shields like butter.
+A-chan: Against Elizabeth, they treat her like another plaything.
+A-chan: Showing absolutely no hesitation to turn her into meat and bones.
+
+[background arg="res://hololiveBackground/background_64.png" fade="0.0"]
+A-chan: Everything happens in under a millisecond.
+
+[background arg="res://hololiveBackground/background_65.png" fade="0.0"]
+A-chan: Elizabeth could only hear sounds of claws against claws cut through the wind.
+A-chan: Yet it was already over, with the demonic guard dogs falling to the ground.
+
+[background arg="res://hololiveBackground/background_66.png" fade="0.0"]
+A-chan: Elizabeth calmly makes her way toward the Advent hideout.
+A-chan: There's nothing she could see but flashing red lines at the end of the tunnel.
+A-chan: The roaring voice came out, like an invitation to hell.
+A-chan: But Elizabeth took her steps nonetheless.
+
+[background arg="res://hololiveBackground/background_67.png" fade="0.0"]
+A-chan: Inside, she could feel the murderous look of monsters surrounded.
+A-chan: But none of them worry her more than the cocoon atop her head.
+[background arg="res://hololiveBackground/background_68.png" fade="0.0"]
+Shiori: Oh! Give it a break, will you?
+Shiori said during her reading session of the forbidden materials.
+Shiori: I already saw it. There’s no reason for you to fight.
+Shiori: The prophecy will be true, I swear on my words.
+Shiori: Why defy your destiny, Liz?
+Shiori: Why not use your remaining time to enjoy life? You won’t like what comes after.
+[background arg="res://hololiveBackground/background_69.png" fade="0.0"]
+Elizabeth: Shiori...
+Elizabeth: I've had enough of your bullshit.
+[background arg="res://hololiveBackground/background_70.png" fade="0.0"]
+A-chan: ‘Ét Ca Li Bù’ Elizabeth screams as she unleashes her ultimate move.
+A-chan: A powerful slash that cuts through every wicked being.
+A-chan: And with that, she puts an end to Advent roaming.
+A-chan: Restoring the peace to her beloved kingdom.
+[background arg="res://hololiveBackground/background_71.png" fade="0.0"]
+A-chan: In honor of her deeds, the people rename their kingdom 'Bloodflame'
+A-chan: But even when Advent is gone, the Bloodflame kingdom still lives in horror.
+A-chan: Then spark up multiple protests against talented people.
+A-chan: Common folks grow fear of them, so they expel them one by one.
+
+[background arg="res://hololiveBackground/background_72.png" fade="0.0"]
+A-chan: However, without talents' help, the society could no longer sustain themselves.
+A-chan: Businesses closed, hunger spread. Row of starving people laying on the streets.
+A-chan: Life was unbearable. There's nothing for them to look ahead to.
+
+[background arg="res://hololiveBackground/background_73.png" fade="0.0"]
+A-chan: Then came a woman in a weird attire, as if she doesn't belong in this era.
+A-chan: It's Kronii. She claimed herself to be a time traveler.
+A-chan: She said she saw the end of time.
+A-chan: She calls it the deadline, which matches with what is written in Shiori's prophecy.
+A-chan: by Kronii words 'I will restore the Bloodflame kingdom to stand against its doom!'
+A-chan: 'Even without the talents, we can still return to our glory!'
+A-chan: 'And to do so, I need everyone's help.'
+A-chan: 'I'm perfect, so I don't have to work.'
+A-chan: 'Everyone else is less perfect, so better work your ass off. Children will be put in the mines…'
+A-chan: Her words spark controversy at first, but the kingdom grows wealthy obeying her orders.
+A-chan: She also changed the Bloodflame symbol into a leaf for patriotism reasons.
+
+[background arg="res://hololiveBackground/background_74.png" fade="0.0"]
+Emma: Ehh… why is it empty now?
+A-chan: Ah, the dev ran out of time to work on the game.
+A-chan: So our story is going to end here.
+Casper: Boringgg
+Arthur: How dare him, what a lazy piece of doo doo!
+Arthur: I hope he will lose the jam.
+Emma: Agree…
+Emma: We should write some hateful comments on his page later.
+Emma: It would help motivate him.
+Arthur: Serve him right!
+Casper: Eh, I don’t want to…
+Arthur: No excuse!
+Arthur: You all better flood the comment sections with cursed words!!
